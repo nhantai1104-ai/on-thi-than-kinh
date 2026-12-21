@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ôn thi Thần kinh</title>
+<meta name="claude:search" content="Ứng dụng ôn thi môn Thần kinh cho sinh viên y khoa, soạn theo từng bài từ slide và ghi chú bài giảng. Mỗi bài có phần kiến thức với sơ đồ cơ chế, tóm tắt 80:20, flashcard lật thẻ và trắc nghiệm vận dụng dạng ca lâm sàng có giải thích. Giao diện nền trắng, dải màu xanh mòng két, giống một sổ tay học tập.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a href="#" class="brand" id="brand">Thần kinh<span>Ôn thi học kỳ</span></a>
+    <div class="top-stat" id="topStat"></div>
+  </div>
+</header>
+<main id="app" class="wrap"><p class="loading">Đang tải bài học…</p></main>
+<footer class="wrap foot">Soạn từ slide bộ môn và ghi chú bài giảng. <b>BG</b> = ghi chú viết tay trong bài giảng · <b class="warn-t">!</b> = slide ghi khác giải phẫu chuẩn, đọc kỹ.</footer>
+<script src="data/lessons.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
